@@ -92,6 +92,7 @@ This list is for websites, services, software, tools and more: everything that y
 - [Micro-Cap](http://www.spectrum-soft.com/download/download.shtm) - Professional-grade mixed signal simulator with wide variety of interactive simulation types.
 - [GeckoCIRCUITS](https://de.wikipedia.org/wiki/GeckoCircuits) - Open Source Power Electronic Circuit Simulator. [GitHub Project](https://github.com/geckocircuits/GeckoCIRCUITS). Direct [download link](http://gecko-simulations.com/GeckoCIRCUITS/GeckoCIRCUITS.zip) due to broken website.
 - [Proteus](https://www.labcenter.com/) - PCB Design and Circuit Simulator Software.
+- [[PySCPI-Lab]](https://pyvisa-scpi-oscilloscope-simulator-wpv57wzndtjiekb6auylfj.streamlit.app/) - A web-based virtual electronics tool (oscilloscope, DMM, signal generator, and DC power supply) powered by pyvisa-sim and Streamlit for learning and testing SCPI commands.[[GitHub Project]](https://github.com/hzzqq1/Pyvisa-SCPI-Oscilloscope-Simulator/tree/main)
 
 ### Verilog HDL Simulators
 
